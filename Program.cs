@@ -1,6 +1,7 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.IO;
+using System.Linq;
 
 namespace APS_SORTS_PERFORMANCE
 {
@@ -8,8 +9,8 @@ namespace APS_SORTS_PERFORMANCE
     {
         static void Main(string[] args)
         {
-            // 1. Caminho de um dos arquivos .txt da coleção de dados externos
-            string caminhoArquivo = "dados/dados_exemplo.txt";
+            // 1. Caminho do arquivo .txt com a massa de dados 
+            string caminhoArquivo = "dados/dtdecr50kdup2.txt";
 
             if (!File.Exists(caminhoArquivo))
             {
@@ -17,45 +18,49 @@ namespace APS_SORTS_PERFORMANCE
                 return;
             }
 
-            // 2. AQUISIÇÃO DOS DADOS (FORA DO CRONÔMETRO - Exigência do edital da APS)[cite: 10]
-            string[] linhas = File.ReadAllLines(caminhoArquivo);
-            int[] vetorOriginal = Array.ConvertAll(linhas, int.Parse);
+            // 2. LEITURA DOS DADOS (FORA DO CRONÔMETRO
+            // Filtra linhas vazias ou com espaços em branco para evitar erros de conversão
+            int[] vetorOriginal = File.ReadAllLines(caminhoArquivo)
+                .Where(linha => !string.IsNullOrWhiteSpace(linha))
+                .Select(linha => int.Parse(linha.Trim()))
+                .ToArray();
 
             Console.WriteLine($"[Leitura Concluída] Arquivo carregado com {vetorOriginal.Length} elementos.");
             Stopwatch stopwatch = new Stopwatch();
 
-            
             /*
             // ---------------------------------------------------------
-            // TESTE 1: SELECTION SORT (Responsabilidade da Dupla 1)
+            // TESTE 1: SELECTION SORT
             // ---------------------------------------------------------
-            int[] vetorSelection = (int[])vetorOriginal.Clone(); // Clona para preservar a massa original
+            int[] vetorSelection = (int[])vetorOriginal.Clone(); // Clona para preservar o vetor original
             
             stopwatch.Start(); // INICIA O CRONÔMETRO APENAS PARA O SORT
             SelectionSort.Ordenar(vetorSelection);
             stopwatch.Stop(); // PARA O CRONÔMETRO
             
-            Console.WriteLine($"Selection Sort - Tempo: {stopwatch.ElapsedMilliseconds} ms");
+            double tempoSelectionMs = (stopwatch.ElapsedTicks * 1000.0) / Stopwatch.Frequency;
+            Console.WriteLine($"Selection Sort - Tempo: {tempoSelectionMs:F4} ms");
             stopwatch.Reset();
             */
 
             /*
             // ---------------------------------------------------------
-            // TESTE 2: MERGE SORT (Responsabilidade da Dupla 2)
+            // TESTE 2: MERGE SORT
             // ---------------------------------------------------------
             int[] vetorMerge = (int[])vetorOriginal.Clone();
             
             stopwatch.Start();
-            MergeSort.Ordenar(vetorMerge, 0, vetorMerge.Length - 1);
+            MergeSort.Ordenar(vetorMerge);
             stopwatch.Stop();
             
-            Console.WriteLine($"Merge Sort - Tempo: {stopwatch.ElapsedMilliseconds} ms");
+            double tempoMergeMs = (stopwatch.ElapsedTicks * 1000.0) / Stopwatch.Frequency;
+            Console.WriteLine($"Merge Sort - Tempo: {tempoMergeMs:F4} ms");
             stopwatch.Reset();
             */
 
             /*
             // ---------------------------------------------------------
-            // TESTE 3: BUCKET SORT (Responsabilidade da Dupla 3)
+            // TESTE 3: BUCKET SORT
             // ---------------------------------------------------------
             int[] vetorBucket = (int[])vetorOriginal.Clone();
             
@@ -63,11 +68,28 @@ namespace APS_SORTS_PERFORMANCE
             BucketSort.Ordenar(vetorBucket);
             stopwatch.Stop();
             
-            Console.WriteLine($"Bucket Sort - Tempo: {stopwatch.ElapsedMilliseconds} ms");
+            double tempoBucketMs = (stopwatch.ElapsedTicks * 1000.0) / Stopwatch.Frequency;
+            Console.WriteLine($"Bucket Sort - Tempo: {tempoBucketMs:F4} ms");
+            stopwatch.Reset();
+            */
+
+            /**/
+            // ---------------------------------------------------------
+            // EXEMPLO: INSERTION SORT 
+            // ---------------------------------------------------------
+            int[] vetorInsertion = (int[])vetorOriginal.Clone();
+            
+            stopwatch.Start();
+            InsertionSort.Ordenar(vetorInsertion);
+            stopwatch.Stop();
+            
+            double tempoInsertionMs = (stopwatch.ElapsedTicks * 1000.0) / Stopwatch.Frequency;
+            Console.WriteLine($"Insertion Sort - Tempo: {tempoInsertionMs:F4} ms");
+            stopwatch.Reset();
+            /**/
 
             Console.WriteLine("\nPressione qualquer tecla para encerrar.");
             Console.ReadKey();
-            */
         }
     }
 }
