@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj": {}
+    "c:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj": {}
   },
   "projects": {
-    "C:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj": {
+    "c:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj",
+        "projectUniqueName": "c:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj",
         "projectName": "APS_SORTS_PERFORMANCE",
-        "projectPath": "C:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj",
+        "projectPath": "c:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj",
         "packagesPath": "C:\\Users\\Quites\\.nuget\\packages\\",
-        "outputPath": "C:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\obj\\",
+        "outputPath": "c:\\CODESPACE\\SORT\\APS_SORTS_PERFORMANCE\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Quites\\AppData\\Roaming\\NuGet\\NuGet.Config"
