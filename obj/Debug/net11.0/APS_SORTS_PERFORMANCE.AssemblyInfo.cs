@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("APS_SORTS_PERFORMANCE")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+432c317f8edbed8691b707bb15fe1ceed4fb629d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fcc2c5e102cfd0f925c8eaf406af5504bb61b627")]
 [assembly: System.Reflection.AssemblyProductAttribute("APS_SORTS_PERFORMANCE")]
 [assembly: System.Reflection.AssemblyTitleAttribute("APS_SORTS_PERFORMANCE")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
