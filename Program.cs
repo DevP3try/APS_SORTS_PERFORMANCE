@@ -95,6 +95,7 @@ namespace APS_SORTS_PERFORMANCE
 }
 
 
+<<<<<<< HEAD
 
 //teste de performance
 
@@ -104,3 +105,7 @@ namespace APS_SORTS_PERFORMANCE
 
 
 //teste da aula  de novo pelo amor de deus 
+=======
+// teste de Anderson
+//teste de performance
+>>>>>>> 9d63fbb3d0e0f322dbfb16ff4f73768f5e1b753b
