@@ -8,19 +8,19 @@
     "net11.0": []
   },
   "packageFolders": {
-    "C:\\Users\\gpsantos8\\.nuget\\packages\\": {}
+    "/home/gpsantos8/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\gpsantos8\\OneDrive - Stefanini\\dupla\\faculdade\\APS\\APS_4_semestre\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj",
+      "projectUniqueName": "/home/gpsantos8/Documentos/programacao/APS_SORTS_PERFORMANCE/APS_SORTS_PERFORMANCE.csproj",
       "projectName": "APS_SORTS_PERFORMANCE",
-      "projectPath": "C:\\Users\\gpsantos8\\OneDrive - Stefanini\\dupla\\faculdade\\APS\\APS_4_semestre\\APS_SORTS_PERFORMANCE\\APS_SORTS_PERFORMANCE.csproj",
-      "packagesPath": "C:\\Users\\gpsantos8\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\gpsantos8\\OneDrive - Stefanini\\dupla\\faculdade\\APS\\APS_4_semestre\\APS_SORTS_PERFORMANCE\\obj\\",
+      "projectPath": "/home/gpsantos8/Documentos/programacao/APS_SORTS_PERFORMANCE/APS_SORTS_PERFORMANCE.csproj",
+      "packagesPath": "/home/gpsantos8/.nuget/packages/",
+      "outputPath": "/home/gpsantos8/Documentos/programacao/APS_SORTS_PERFORMANCE/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\gpsantos8\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/home/gpsantos8/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100-rc.2.26504.105/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/home/gpsantos8/.dotnet/sdk/11.0.100-rc.2.26504.105/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.Extensions.Caching.Abstractions": "(,11.0.0-rc.2.26504.105]",
