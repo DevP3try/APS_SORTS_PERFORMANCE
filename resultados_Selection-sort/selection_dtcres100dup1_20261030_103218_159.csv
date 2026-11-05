@@ -1,0 +1,11 @@
+Algoritmo;Arquivo;Quantidade;Execucao;Tempo_ms;Correto
+Selection Sort;dtcres100dup1.txt;100;1;0,697000;True
+Selection Sort;dtcres100dup1.txt;100;2;0,060000;True
+Selection Sort;dtcres100dup1.txt;100;3;0,018000;True
+Selection Sort;dtcres100dup1.txt;100;4;0,052400;True
+Selection Sort;dtcres100dup1.txt;100;5;0,040600;True
+Selection Sort;dtcres100dup1.txt;100;6;0,019400;True
+Selection Sort;dtcres100dup1.txt;100;7;0,016800;True
+Selection Sort;dtcres100dup1.txt;100;8;0,014900;True
+Selection Sort;dtcres100dup1.txt;100;9;0,022400;True
+Selection Sort;dtcres100dup1.txt;100;10;0,014100;True

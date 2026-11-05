@@ -1,0 +1,11 @@
+Algoritmo;Arquivo;Quantidade;Execucao;Tempo_ms;Correto
+Selection Sort;dtaleat10kdup1.txt;10000;1;22,457500;True
+Selection Sort;dtaleat10kdup1.txt;10000;2;27,484200;True
+Selection Sort;dtaleat10kdup1.txt;10000;3;24,351400;True
+Selection Sort;dtaleat10kdup1.txt;10000;4;24,689000;True
+Selection Sort;dtaleat10kdup1.txt;10000;5;23,555400;True
+Selection Sort;dtaleat10kdup1.txt;10000;6;69,541800;True
+Selection Sort;dtaleat10kdup1.txt;10000;7;49,355400;True
+Selection Sort;dtaleat10kdup1.txt;10000;8;34,432000;True
+Selection Sort;dtaleat10kdup1.txt;10000;9;24,304700;True
+Selection Sort;dtaleat10kdup1.txt;10000;10;30,351600;True

@@ -1,0 +1,11 @@
+Algoritmo;Arquivo;Quantidade;Execucao;Tempo_ms;Correto
+Selection Sort;dtdecr100kdup1.txt;100000;1;4684,517900;True
+Selection Sort;dtdecr100kdup1.txt;100000;2;5197,711400;True
+Selection Sort;dtdecr100kdup1.txt;100000;3;5242,315000;True
+Selection Sort;dtdecr100kdup1.txt;100000;4;5234,710700;True
+Selection Sort;dtdecr100kdup1.txt;100000;5;5822,563600;True
+Selection Sort;dtdecr100kdup1.txt;100000;6;5894,431500;True
+Selection Sort;dtdecr100kdup1.txt;100000;7;4917,226600;True
+Selection Sort;dtdecr100kdup1.txt;100000;8;5197,680400;True
+Selection Sort;dtdecr100kdup1.txt;100000;9;6316,551200;True
+Selection Sort;dtdecr100kdup1.txt;100000;10;5998,188700;True

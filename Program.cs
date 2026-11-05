@@ -32,15 +32,68 @@ namespace APS_SORTS_PERFORMANCE
             // ---------------------------------------------------------
             // TESTE 1: SELECTION SORT
             // ---------------------------------------------------------
-            int[] vetorSelection = (int[])vetorOriginal.Clone(); // Clona para preservar o vetor original
             
-            stopwatch.Start(); // INICIA O CRONÔMETRO APENAS PARA O SORT
-            SelectionSort.Ordenar(vetorSelection);
-            stopwatch.Stop(); // PARA O CRONÔMETRO
-            
-            double tempoSelectionMs = (stopwatch.ElapsedTicks * 1000.0) / Stopwatch.Frequency;
-            Console.WriteLine($"Selection Sort - Tempo: {tempoSelectionMs:F4} ms");
-            stopwatch.Reset();
+            // Resultado de referência, preparado fora da medição.
+        int[] esperado = (int[])vetorOriginal.Clone();
+        Array.Sort(esperado);
+
+        // Aquecimento: execução não incluída nos resultados.
+        int[] aquecimento = (int[])vetorOriginal.Clone();
+        SelectionSort.Ordenar(aquecimento);
+
+        string pastaResultados = "resultados";
+        Directory.CreateDirectory(pastaResultados);
+
+        string nomeArquivo = Path.GetFileNameWithoutExtension(caminhoArquivo);
+        string identificador = DateTime.Now.ToString("yyyyMMdd_HHmmss_fff");
+
+        string caminhoCsv = Path.Combine(
+            pastaResultados,
+            $"selection_{nomeArquivo}_{identificador}.csv"
+        );
+
+        using (var escritor = new StreamWriter(caminhoCsv))
+        {
+            escritor.WriteLine(
+                "Algoritmo;Arquivo;Quantidade;Execucao;Tempo_ms;Correto"
+            );
+
+            for (int execucao = 1; execucao <= 10; execucao++)
+            {
+                // Cada repetição recebe os mesmos dados originais.
+                int[] vetorSelection = (int[])vetorOriginal.Clone();
+
+                var cronometro = new Stopwatch();
+
+                cronometro.Start();
+                SelectionSort.Ordenar(vetorSelection);
+                cronometro.Stop();
+
+                // Conferência e gravação ficam fora do cronômetro.
+                bool correto = vetorSelection.SequenceEqual(esperado);
+                double tempoMs = cronometro.Elapsed.TotalMilliseconds;
+
+                string tempoTexto = tempoMs.ToString(
+                    "F6",
+                    System.Globalization.CultureInfo.GetCultureInfo("pt-BR")
+                );
+
+                escritor.WriteLine(
+                    $"Selection Sort;{Path.GetFileName(caminhoArquivo)};" +
+                    $"{vetorOriginal.Length};{execucao};{tempoTexto};{correto}"
+                );
+
+                Console.WriteLine(
+                    $"Execução {execucao}: {tempoTexto} ms | Correto: {correto}"
+                );
+
+                if (!correto)
+                    throw new InvalidOperationException("A ordenação falhou.");
+            }
+        }
+
+        Console.WriteLine($"Resultados salvos em: {Path.GetFullPath(caminhoCsv)}");
+
             */
 
             /*

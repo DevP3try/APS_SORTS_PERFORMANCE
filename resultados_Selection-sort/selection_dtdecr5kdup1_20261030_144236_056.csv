@@ -1,0 +1,11 @@
+Algoritmo;Arquivo;Quantidade;Execucao;Tempo_ms;Correto
+Selection Sort;dtdecr5kdup1.txt;5000;1;7,423100;True
+Selection Sort;dtdecr5kdup1.txt;5000;2;7,642200;True
+Selection Sort;dtdecr5kdup1.txt;5000;3;7,783400;True
+Selection Sort;dtdecr5kdup1.txt;5000;4;11,056600;True
+Selection Sort;dtdecr5kdup1.txt;5000;5;9,054000;True
+Selection Sort;dtdecr5kdup1.txt;5000;6;8,678700;True
+Selection Sort;dtdecr5kdup1.txt;5000;7;7,702400;True
+Selection Sort;dtdecr5kdup1.txt;5000;8;9,062800;True
+Selection Sort;dtdecr5kdup1.txt;5000;9;12,897300;True
+Selection Sort;dtdecr5kdup1.txt;5000;10;8,135200;True
