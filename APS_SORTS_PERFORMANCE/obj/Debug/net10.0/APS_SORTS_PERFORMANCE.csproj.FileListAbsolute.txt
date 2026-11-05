@@ -1,0 +1,15 @@
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\bin\Debug\net10.0\APS_SORTS_PERFORMANCE.exe
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\bin\Debug\net10.0\APS_SORTS_PERFORMANCE.deps.json
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\bin\Debug\net10.0\APS_SORTS_PERFORMANCE.runtimeconfig.json
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\bin\Debug\net10.0\APS_SORTS_PERFORMANCE.dll
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\bin\Debug\net10.0\APS_SORTS_PERFORMANCE.pdb
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.AssemblyInfoInputs.cache
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.AssemblyInfo.cs
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.csproj.CoreCompileInputs.cache
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.sourcelink.json
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.dll
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\refint\APS_SORTS_PERFORMANCE.dll
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.pdb
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\APS_SORTS_PERFORMANCE.genruntimeconfig.cache
+C:\Users\Otavio\OneDrive\Desktop\APS - CODE\APS_SORTS_PERFORMANCE\obj\Debug\net10.0\ref\APS_SORTS_PERFORMANCE.dll
