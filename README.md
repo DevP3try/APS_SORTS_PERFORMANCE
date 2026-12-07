@@ -78,6 +78,17 @@ dotnet run --project src -- --synthetic --runs 3
 | `--export <path>` | Export aggregated results to a CSV file. |
 | `--help` | Print usage instructions and available options. |
 
+## Contributors
+
+Developed as a collaborative Computer Science project at UNIP, with responsibilities divided across sorting implementations and core benchmarking infrastructure:
+
+| Module / Responsibility | Contributors |
+| :--- | :--- |
+| **Core Architecture, Benchmark Engine & CLI** | [@DevP3try](https://github.com/DevP3try) |
+| **Selection Sort** (`SelectionSort.cs`) | [@GabrielPimentel1](https://github.com/GabrielPimentel1) • [@vinicr00](https://github.com/vinicr00) |
+| **Merge Sort** (`MergeSort.cs`) | [@Tavoott](https://github.com/Tavoott) • [@Martinstein7](https://github.com/Martinstein7) |
+| **Bucket Sort** (`BucketSort.cs`) | [@gustavo-tsp](https://github.com/gustavo-tsp) • [@roro555g](https://github.com/roro555g) |
+
 ## License
 
 This project is released under the [MIT License](LICENSE).
