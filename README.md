@@ -1,24 +1,83 @@
-# Performance Analysis of Sorting Algorithms in C#
+<div align="center">
 
-> Projeto desenvolvido como parte das **Atividades Práticas Supervisionadas (APS)** do curso de **Ciência da Computação da Universidade Paulista (UNIP)**. O sistema avalia, compara e analisa empiricamente a eficiência de diferentes algoritmos de ordenação utilizando grandes massas de dados externos.
+<img src="assets/banner.svg" width="100%" alt="Project Banner" />
 
----
+[![C#](https://img.shields.io/badge/C%23-181512?style=for-the-badge&labelColor=D4B974&color=D4B974)](https://github.com/DevP3try/APS_SORTS_PERFORMANCE)
+[![.NET 11](https://img.shields.io/badge/.NET_11-181512?style=for-the-badge&labelColor=D67A4B&color=D67A4B)](https://github.com/DevP3try/APS_SORTS_PERFORMANCE)
+[![Zero Dependencies](https://img.shields.io/badge/Zero_Dependencies-181512?style=for-the-badge&labelColor=6BB37B&color=6BB37B)](https://github.com/DevP3try/APS_SORTS_PERFORMANCE)
+[![MIT License](https://img.shields.io/badge/MIT_License-181512?style=for-the-badge&labelColor=D4B974&color=D4B974)](https://github.com/DevP3try/APS_SORTS_PERFORMANCE)
 
-## Sobre o Projeto
+</div>
 
-O objetivo principal deste projeto é implementar, isolar e analisar o desempenho computacional de algoritmos de ordenação clássicos. Para garantir o rigor científico e técnico exigido pelo edital acadêmico:
-- **Isolamento de Custo:** A leitura e o carregamento dos ficheiros externos em disco (`.txt`) são executados estritamente **fora** do cronómetro.
-- **Alta Precisão de Medição:** Utilização da classe `Stopwatch` baseada em *ticks* (`ElapsedTicks` e `Stopwatch.Frequency`) para capturar tempos em escala de microssegundos/milissegundos decimais, superando as limitações de hardware moderno ("0 ms").
-- **Robustez de Dados:** Tratamento e filtragem de massa de dados utilizando `LINQ` para ignorar linhas vazias ou formatações inválidas.
+# APS_SORTS_PERFORMANCE
 
----
+### Empirical Runtime & Complexity Analysis of Sorting Algorithms in C#
 
-## Algoritmos Implementados
+## Overview
 
-O projeto conta com uma arquitetura modular em C#, contendo exatamente os três métodos oficiais escolhidos para a análise comparativa:
+`APS_SORTS_PERFORMANCE` is an open-source C# benchmark engine that empirically evaluates classic sorting algorithms against large external datasets of integers.
 
-1. **Selection Sort:** Abordagem iterativa baseada na seleção do menor elemento, com complexidade quadrática $O(N^2)$.
-2. **Merge Sort:** Algoritmo eficiente baseado na técnica de divisão e conquista (*Divide and Conquer*), com complexidade $O(N \log N)$.
-3. **Bucket Sort:** Abordagem de distribuição em baldes, ideal para cenários de ordenação por distribuição de valores numéricos.
+The engine loads integer arrays from `.txt` dataset files (one value per line), runs each sorting algorithm under a controlled benchmark protocol, verifies correctness, and aggregates statistical metrics (mean, median, minimum, maximum, and standard deviation) from high-resolution `Stopwatch` timing.
 
----
+## Evaluated Algorithms & Complexity Matrix
+
+| Algorithm | Paradigm | Best | Average | Worst | Auxiliary Space | Stability | Implementation Notes |
+|---|---|---|---|---|---|---|---|
+| Selection Sort | Iterative in-place | O(n²) | O(n²) | O(n²) | O(1) | No | Single-pass selection of the minimum; no early exit. |
+| Merge Sort | Recursive divide and conquer | O(n log n) | O(n log n) | O(n log n) | O(n) | Yes | Reuses a single auxiliary buffer across splits. |
+| Bucket Sort | Distribution into buckets + insertion sort | O(n) | O(n) | O(n²) | O(n) | Yes | Linear-time average case with `n` buckets; 64-bit safe bucket indexing. |
+
+## Benchmarking Methodology
+
+- **JIT warm-up:** a single unmeasured warm-up pass is executed before measured repetitions to stabilize JIT compilation.
+- **Isolation:** every repetition operates on a fresh clone of the original dataset.
+- **Correctness:** after each sort, the result is validated against a reference sorted array (`Array.Sort`) using sequence equality; an `InvalidOperationException` is thrown on failure.
+- **Timing:** high-resolution `System.Diagnostics.Stopwatch` measuring `Elapsed.TotalMilliseconds`.
+- **Aggregation:** mean, median, minimum, maximum, and standard deviation are computed in C# for each algorithm and dataset.
+
+## Project Structure
+
+```text
+APS_SORTS_PERFORMANCE/
+├── assets/
+│   └── banner.svg
+├── dados/                        # Existing dataset files
+├── src/
+│   ├── APS_SORTS_PERFORMANCE.csproj
+│   ├── Program.cs
+│   ├── Algorithms/
+│   │   ├── ISortingAlgorithm.cs
+│   │   ├── SelectionSort.cs
+│   │   ├── MergeSort.cs
+│   │   └── BucketSort.cs
+│   └── Benchmarking/
+│       ├── BenchmarkRunner.cs
+│       ├── BenchmarkResult.cs
+│       ├── DatasetLoader.cs
+│       └── CsvExporter.cs
+├── .gitignore
+├── LICENSE
+└── README.md
+```
+
+## Getting Started & CLI Usage
+
+```bash
+dotnet build src/APS_SORTS_PERFORMANCE.csproj
+dotnet run --project src -- --synthetic --runs 3
+```
+
+### CLI Flags
+
+| Flag | Description |
+|---|---|
+| `--file <path>` | Benchmark a specific dataset file. |
+| `--dir <path>` | Benchmark all `.txt` files in a directory. |
+| `--synthetic` | Run the synthetic multi-size benchmark sweep. |
+| `--runs <number>` | Number of measured repetitions per dataset (default: `10`). |
+| `--export <path>` | Export aggregated results to a CSV file. |
+| `--help` | Print usage instructions and available options. |
+
+## License
+
+This project is released under the [MIT License](LICENSE).
